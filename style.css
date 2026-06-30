@@ -1,0 +1,283 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+:root{
+    --primary-color:#24292e;
+    --secondary-color:#586069;
+    --accent-color:#0366d6;
+    --background-color:#f6f8fa;
+    --text-color:#24292e;
+    --light-gray:#f0f0f0;
+    --text-gray:#666;
+    --border-radius:8px;
+}
+
+body{
+    font-family:Arial,sans-serif;
+    background-color:var(--background-color);
+    color:var(--text-color);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    padding:20px;
+}
+
+.container{
+    width:100%;
+    max-width:700px;
+    background:white;
+    padding:20px;
+    border-radius:var(--border-radius);
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+header{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+header h1{
+    color:var(--primary-color);
+    margin-bottom:10px;
+}
+
+header p{
+    color:var(--secondary-color);
+}
+
+.search-container{
+    display:flex;
+    gap:10px;
+    margin-bottom:20px;
+}
+
+#search-input{
+    flex:1;
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:4px;
+    font-size:16px;
+}
+
+#search-input:focus{
+    outline:none;
+    border-color:var(--accent-color);
+}
+
+button{
+    padding:12px 20px;
+    background:var(--accent-color);
+    color:white;
+    border:none;
+    border-radius:4px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#0256b5;
+}
+
+.hidden{
+    display:none;
+}
+
+#profile-container{
+    background:var(--background-color);
+    padding:20px;
+    border-radius:var(--border-radius);
+}
+
+.profile-header{
+    display:flex;
+    gap:20px;
+    align-items:center;
+    margin-bottom:20px;
+}
+
+#profile-picture{
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    object-fit:cover;
+    border:3px solid var(--accent-color);
+}
+
+.profile-info{
+    flex:1;
+}
+
+#profile-name{
+    color:var(--primary-color);
+    margin-bottom:5px;
+}
+
+#profile-username{
+    color:var(--secondary-color);
+    margin-bottom:10px;
+}
+
+#profile-bio{
+    margin-bottom:10px;
+}
+
+.location-date{
+    color:var(--secondary-color);
+    margin-bottom:10px;
+}
+
+.location-date p{
+    margin-bottom:5px;
+}
+
+.button{
+    display:inline-block;
+    padding:10px 15px;
+    background:var(--accent-color);
+    color:white;
+    text-decoration:none;
+    border-radius:4px;
+}
+
+.button:hover{
+    background:#0256b5;
+}
+
+.stats{
+    display:flex;
+    justify-content:space-around;
+    margin:20px 0;
+    flex-wrap:wrap;
+    gap:15px;
+}
+
+.stat{
+    text-align:center;
+    color:var(--secondary-color);
+}
+
+.stat i{
+    color:var(--accent-color);
+    margin-right:5px;
+}
+
+.additional-info{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+    border-top:1px solid #ddd;
+    padding-top:15px;
+}
+
+.info-item{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.info-item i{
+    color:var(--accent-color);
+}
+
+.info-item a{
+    color:var(--accent-color);
+    text-decoration:none;
+}
+
+.info-item a:hover{
+    text-decoration:underline;
+}
+
+.repos-section{
+    margin-top:20px;
+}
+
+.repos-section h3{
+    margin-bottom:10px;
+}
+
+.repos-container{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+}
+
+.repo-card{
+    background:white;
+    border:1px solid #ddd;
+    border-radius:6px;
+    padding:12px;
+    transition:0.3s;
+}
+
+.repo-card:hover{
+    transform:translateY(-2px);
+    box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+
+.repo-name{
+    color:var(--accent-color);
+    font-weight:bold;
+    text-decoration:none;
+}
+
+.repo-name:hover{
+    text-decoration:underline;
+}
+
+.repo-description{
+    color:var(--text-gray);
+    margin:8px 0;
+}
+
+.repo-meta{
+    display:flex;
+    gap:15px;
+    color:var(--text-gray);
+    font-size:14px;
+}
+
+.loading-repos{
+    text-align:center;
+    color:var(--text-gray);
+    padding:15px;
+}
+
+.no-repos{
+    text-align:center;
+    color:var(--text-gray);
+    padding:20px;
+}
+
+#error-message{
+    color:red;
+    text-align:center;
+    margin-top:10px;
+}
+
+@media(max-width:600px){
+
+    .profile-header{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .stats{
+        flex-direction:column;
+    }
+
+    .additional-info{
+        align-items:center;
+    }
+
+    .search-container{
+        flex-direction:column;
+    }
+
+    button{
+        width:100%;
+    }
+}
